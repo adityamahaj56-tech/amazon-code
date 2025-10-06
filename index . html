@@ -1,1 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amazon Affiliate Coupons – Best Deals</title>
+  <meta name="description" content="Find the latest Amazon affiliate coupons and exclusive deals to save more on your next purchase.">
+  <style>
+    :root {
+      --bg: #f9fafb;
+      --card: #fff;
+      --accent: #ff9900;
+      --text: #111827;
+      --muted: #6b7280;
+      --radius: 12px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    header {
+      text-align: center;
+      background: #fff;
+      padding: 40px 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    header h1 {
+      font-size: 2rem;
+      margin: 0;
+      color: var(--accent);
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 1rem;
+      margin-top: 8px;
+    }
+
+    .coupon-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+      overflow: hidden;
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover { transform: translateY(-4px); }
+
+    .thumb img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .info {
+      padding: 16px;
+    }
+
+    .title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin: 0 0 6px;
+    }
+
+    .price-row {
+      display: flex;
+      gap: 8px;
+      align-items: baseline;
+      margin-bottom: 10px;
+    }
+
+    .price { font-size: 1.2rem; font-weight: 700; }
+    .orig { color: var(--muted); text-decoration: line-through; font-size: .9rem; }
+
+    .coupon {
+      background: #fff7ed;
+      border: 1px dashed rgba(0,0,0,0.1);
+      border-radius: 6px;
+      padding: 6px 10px;
+      font-weight: 600;
+      color: #92400e;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-weight: 600;
+      display: inline-block;
+      text-align: center;
+      transition: background 0.3s;
+    }
+
+    .btn:hover { background: #e68a00; }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      padding: 30px 20px;
+      background: #fff;
+      border-top: 1px solid #eee;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🔥 Amazon Affiliate Coupons</h1>
+    <p>Grab the hottest deals and discount codes — updated daily!</p>
+  </header>
+
+  <section class="coupon-grid">
+
+    <!-- Coupon 1 -->
+    <div class="card">
+      <div class="thumb">
+        <img src="https://via.placeholder.com/400x200?text=Wireless+Headphones" alt="Wireless Headphones">
+      </div>
+      <div class="info">
+        <h2 class="title">Wireless Headphones</h2>
+        <div class="price-row">
+          <span class="price">₹1,999</span>
+          <span class="orig">₹3,499</span>
+        </div>
+        <span class="coupon">SAVE40</span>
+        <a href="https://www.amazon.in/dp/PRODUCT_ID1/?tag=YOUR_AFFILIATE_TAG" class="btn" target="_blank">Get Deal</a>
+      </div>
+    </div>
+
+    <!-- Coupon 2 -->
+    <div class="card">
+      <div class="thumb">
+        <img src="https://via.placeholder.com/400x200?text=Smart+Watch" alt="Smart Watch">
+      </div>
+      <div class="info">
+        <h2 class="title">Smart Watch – Fitness Tracker</h2>
+        <div class="price-row">
+          <span class="price">₹2,499</span>
+          <span class="orig">₹4,999</span>
+        </div>
+        <span class="coupon">FIT20</span>
+        <a href="https://www.amazon.in/dp/PRODUCT_ID2/?tag=YOUR_AFFILIATE_TAG" class="btn" target="_blank">Get Deal</a>
+      </div>
+    </div>
+
+    <!-- Coupon 3 -->
+    <div class="card">
+      <div class="thumb">
+        <img src="https://via.placeholder.com/400x200?text=Bluetooth+Speaker" alt="Bluetooth Speaker">
+      </div>
+      <div class="info">
+        <h2 class="title">Portable Bluetooth Speaker</h2>
+        <div class="price-row">
+          <span class="price">₹1,299</span>
+          <span class="orig">₹2,699</span>
+        </div>
+        <span class="coupon">MUSIC30</span>
+        <a href="https://www.amazon.in/dp/PRODUCT_ID3/?tag=YOUR_AFFILIATE_TAG" class="btn" target="_blank">Get Deal</a>
+      </div>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>Disclaimer: This website contains Amazon affiliate links. We may earn a small commission when you make a purchase through these links, at no extra cost to you.</p>
+  </footer>
+
+</body>
+</html>
 
